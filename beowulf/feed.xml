@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Beowulf</title>
+    <link>https://bptheodore.github.io/audiobook-podcasts/beowulf/</link>
+    <atom:link href="https://bptheodore.github.io/audiobook-podcasts/beowulf/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Beowulf by Unknown, translated by Francis Barton Gummere.
+
+Beowulf was composed by an anonymous Anglo-Saxon poet. Francis Barton Gummere translates this beautiful poem. Beowulf is an epic poem. The main character, Beowulf, proves himself a hero as he battles against supernatural demons and beasts. (Summary by Tad E.)
+
+This podcast is a personal redistribution of the public-domain audiobook from LibriVox. This feed only lists the chapters and cover art; the audio stays on the source&#x27;s host.
+
+LibriVox page: https://librivox.org/beowulf-by-unknown/
+Internet Archive: https://archive.org/details/beowulf_te_librivox</description>
+    <language>en</language>
+    <copyright>Public Domain</copyright>
+    <pubDate>Sun, 14 Jan 2007 12:00:00 +0000</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:58:25 +0000</lastBuildDate>
+    <generator>audiobook-podcasts feed builder</generator>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <image>
+      <url>https://bptheodore.github.io/audiobook-podcasts/beowulf/cover.jpg</url>
+      <title>Beowulf</title>
+      <link>https://bptheodore.github.io/audiobook-podcasts/beowulf/</link>
+    </image>
+    <itunes:image href="https://bptheodore.github.io/audiobook-podcasts/beowulf/cover.jpg"/>
+    <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+    <itunes:summary>Beowulf by Unknown, translated by Francis Barton Gummere.
+
+Beowulf was composed by an anonymous Anglo-Saxon poet. Francis Barton Gummere translates this beautiful poem. Beowulf is an epic poem. The main character, Beowulf, proves himself a hero as he battles against supernatural demons and beasts. (Summary by Tad E.)
+
+This podcast is a personal redistribution of the public-domain audiobook from LibriVox. This feed only lists the chapters and cover art; the audio stays on the source&#x27;s host.
+
+LibriVox page: https://librivox.org/beowulf-by-unknown/
+Internet Archive: https://archive.org/details/beowulf_te_librivox</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:category text="Arts">
+      <itunes:category text="Books"/>
+    </itunes:category>
+    <itunes:owner>
+      <itunes:name>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:name>
+    </itunes:owner>
+    <item>
+      <title>01. Prelude-Section 2</title>
+      <description>Section 01 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>01. Prelude-Section 2</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:09:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_01_gummerre_64kb.mp3</guid>
+      <pubDate>Mon, 01 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_01_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_01_gummerre_64kb.mp3" length="4874240" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>02. Sections 3-5</title>
+      <description>Section 02 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>02. Sections 3-5</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:09:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_02_gummerre_64kb.mp3</guid>
+      <pubDate>Tue, 02 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_02_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_02_gummerre_64kb.mp3" length="4669952" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>03. Sections 6-8</title>
+      <description>Section 03 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>03. Sections 6-8</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:09:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_03_gummerre_64kb.mp3</guid>
+      <pubDate>Wed, 03 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_03_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_03_gummerre_64kb.mp3" length="4693504" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>04. Sections 9-11</title>
+      <description>Section 04 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>04. Sections 9-11</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:11:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_04_gummerre_64kb.mp3</guid>
+      <pubDate>Thu, 04 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_04_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_04_gummerre_64kb.mp3" length="5651456" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>05. Sections 12-14</title>
+      <description>Section 05 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>05. Sections 12-14</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:09:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_05_gummerre_64kb.mp3</guid>
+      <pubDate>Fri, 05 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_05_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_05_gummerre_64kb.mp3" length="4687360" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>06. Sections 15-17</title>
+      <description>Section 06 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>06. Sections 15-17</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:10:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_06_gummerre_64kb.mp3</guid>
+      <pubDate>Sat, 06 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_06_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_06_gummerre_64kb.mp3" length="5235712" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>07. Sections 18-20</title>
+      <description>Section 07 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>07. Sections 18-20</itunes:title>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:10:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_07_gummerre_64kb.mp3</guid>
+      <pubDate>Sun, 07 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_07_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_07_gummerre_64kb.mp3" length="5075968" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>08. Sections 21-23</title>
+      <description>Section 08 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>08. Sections 21-23</itunes:title>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:13:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_08_gummerre_64kb.mp3</guid>
+      <pubDate>Mon, 08 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_08_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_08_gummerre_64kb.mp3" length="6600704" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>09. Sections 24-26</title>
+      <description>Section 09 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>09. Sections 24-26</itunes:title>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:12:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_09_gummerre_64kb.mp3</guid>
+      <pubDate>Tue, 09 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_09_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_09_gummerre_64kb.mp3" length="6290944" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>10. Sections 27-29</title>
+      <description>Section 10 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>10. Sections 27-29</itunes:title>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:17:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_10_gummerre_64kb.mp3</guid>
+      <pubDate>Wed, 10 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_10_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_10_gummerre_64kb.mp3" length="8397824" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>11. Sections 30-32</title>
+      <description>Section 11 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>11. Sections 30-32</itunes:title>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:12:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_11_gummerre_64kb.mp3</guid>
+      <pubDate>Thu, 11 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_11_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_11_gummerre_64kb.mp3" length="6074368" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>12. Sections 33-35</title>
+      <description>Section 12 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>12. Sections 33-35</itunes:title>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:15:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_12_gummerre_64kb.mp3</guid>
+      <pubDate>Fri, 12 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_12_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_12_gummerre_64kb.mp3" length="7327232" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>13. Sections 36-38</title>
+      <description>Section 13 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>13. Sections 36-38</itunes:title>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:10:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_13_gummerre_64kb.mp3</guid>
+      <pubDate>Sat, 13 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_13_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_13_gummerre_64kb.mp3" length="5133312" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>14. Sections 39-41</title>
+      <description>Section 14 of Beowulf by Unknown, read by Tad E. (LibriVox). Public domain.</description>
+      <itunes:title>14. Sections 39-41</itunes:title>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:12:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Unknown, translated by Francis Barton Gummere, read by Tad E. for LibriVox</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:beowulf_te_librivox:beowulf_14_gummerre_64kb.mp3</guid>
+      <pubDate>Sun, 14 Jan 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/beowulf_te_librivox/beowulf_14_gummerre_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/beowulf_te_librivox/beowulf_14_gummerre_64kb.mp3" length="6223872" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
