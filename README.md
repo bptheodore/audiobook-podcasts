@@ -6,4 +6,4 @@ Shared GitHub Pages site for public-domain audiobook podcast feeds. Each book li
 
 Each folder holds `feed.xml`, `cover.jpg`, and `index.html`. The root `index.html` lists every published book.
 
-Earlier feeds stay in their own repos: [meditations-podcast](https://bptheodore.github.io/meditations-podcast/feed.xml) and [captain-cook-podcast](https://bptheodore.github.io/captain-cook-podcast/feed.xml).
+Meditations and The Life of Captain James Cook were copied here from the separate `meditations-podcast` and `captain-cook-podcast` repos, with their self links, cover links, and page links pointed at these folders.

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Meditations</title>
+    <link>https://bptheodore.github.io/audiobook-podcasts/meditations/</link>
+    <atom:link href="https://bptheodore.github.io/audiobook-podcasts/meditations/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Meditations by Marcus Aurelius (121–180), translated by George Long, read by LibriVox volunteers.
+
+Marcus Aurelius wrote Meditations in Greek while on campaign between 170 and 180, as a source for his own guidance and self-improvement. These memos survive and continue to inspire others to this day. These writings take the form of quotations varying in length from one sentence to long paragraphs. He explicates the Stoic philosophy that the only way a man can be harmed by others is to allow his reaction to overpower him. He shows no particular religious faith in his writings, but seems to believe that some sort of logical, benevolent force organizes the universe in such a way that even &quot;bad&quot; occurrences happen for the good of the whole. (Summary by Ticktockman)
+
+This podcast is a personal redistribution of the public-domain LibriVox audiobook. The recording is in the public domain. Audio files are hosted by the Internet Archive; this feed only lists the chapters and cover art.
+
+LibriVox page: https://librivox.org/the-meditations-of-marcus-aurelius/
+Internet Archive: https://archive.org/details/meditations_0708_librivox</description>
+    <language>en</language>
+    <copyright>Public Domain</copyright>
+    <pubDate>Fri, 07 Sep 2007 12:00:00 +0000</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:03:11 +0000</lastBuildDate>
+    <generator>meditations-podcast feed builder</generator>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <image>
+      <url>https://bptheodore.github.io/audiobook-podcasts/meditations/cover.jpg</url>
+      <title>Meditations</title>
+      <link>https://bptheodore.github.io/audiobook-podcasts/meditations/</link>
+    </image>
+    <itunes:image href="https://bptheodore.github.io/audiobook-podcasts/meditations/cover.jpg"/>
+    <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+    <itunes:summary>Meditations by Marcus Aurelius (121–180), translated by George Long, read by LibriVox volunteers.
+
+Marcus Aurelius wrote Meditations in Greek while on campaign between 170 and 180, as a source for his own guidance and self-improvement. These memos survive and continue to inspire others to this day. These writings take the form of quotations varying in length from one sentence to long paragraphs. He explicates the Stoic philosophy that the only way a man can be harmed by others is to allow his reaction to overpower him. He shows no particular religious faith in his writings, but seems to believe that some sort of logical, benevolent force organizes the universe in such a way that even &quot;bad&quot; occurrences happen for the good of the whole. (Summary by Ticktockman)
+
+This podcast is a personal redistribution of the public-domain LibriVox audiobook. The recording is in the public domain. Audio files are hosted by the Internet Archive; this feed only lists the chapters and cover art.
+
+LibriVox page: https://librivox.org/the-meditations-of-marcus-aurelius/
+Internet Archive: https://archive.org/details/meditations_0708_librivox</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Philosophy"/>
+    </itunes:category>
+    <itunes:category text="Arts">
+      <itunes:category text="Books"/>
+    </itunes:category>
+    <itunes:owner>
+      <itunes:name>Marcus Aurelius, translated by George Long, read by LibriVox volunteers (LibriVox)</itunes:name>
+    </itunes:owner>
+    <item>
+      <title>00. Introduction</title>
+      <description>Section 00 of Meditations by Marcus Aurelius, translated by George Long, read by Aegist for LibriVox. Public domain.</description>
+      <itunes:title>00. Introduction</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:02:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_00_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Fri, 24 Aug 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_00_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_00_marcusaurelius_64kb.mp3" length="1340313" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>01. Chapter 1</title>
+      <description>Section 01 of Meditations by Marcus Aurelius, translated by George Long, read by Kevin McAsh for LibriVox. Public domain.</description>
+      <itunes:title>01. Chapter 1</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:16:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_01_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Sat, 25 Aug 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_01_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_01_marcusaurelius_64kb.mp3" length="7883882" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>02. Chapter 2</title>
+      <description>Section 02 of Meditations by Marcus Aurelius, translated by George Long, read by Kevin McAsh for LibriVox. Public domain.</description>
+      <itunes:title>02. Chapter 2</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:13:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_02_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Sun, 26 Aug 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_02_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_02_marcusaurelius_64kb.mp3" length="6638154" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>03. Chapter 3</title>
+      <description>Section 03 of Meditations by Marcus Aurelius, translated by George Long, read by Aegist for LibriVox. Public domain.</description>
+      <itunes:title>03. Chapter 3</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:17:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_03_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Mon, 27 Aug 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_03_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_03_marcusaurelius_64kb.mp3" length="8482817" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>04. Chapter 4</title>
+      <description>Section 04 of Meditations by Marcus Aurelius, translated by George Long, read by davyobrian for LibriVox. Public domain.</description>
+      <itunes:title>04. Chapter 4</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:28:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_04_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Tue, 28 Aug 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_04_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_04_marcusaurelius_64kb.mp3" length="13806154" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>05. Chapter 5</title>
+      <description>Section 05 of Meditations by Marcus Aurelius, translated by George Long, read by Cicorée for LibriVox. Public domain.</description>
+      <itunes:title>05. Chapter 5</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:32:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_05_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Wed, 29 Aug 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_05_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_05_marcusaurelius_64kb.mp3" length="15652280" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>06. Chapter 6</title>
+      <description>Section 06 of Meditations by Marcus Aurelius, translated by George Long, read by ontheroad for LibriVox. Public domain.</description>
+      <itunes:title>06. Chapter 6</itunes:title>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:27:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_06_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Thu, 30 Aug 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_06_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_06_marcusaurelius_64kb.mp3" length="13308574" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>07. Chapter 7</title>
+      <description>Section 07 of Meditations by Marcus Aurelius, translated by George Long, read by davyobrian for LibriVox. Public domain.</description>
+      <itunes:title>07. Chapter 7</itunes:title>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:32:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_07_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Fri, 31 Aug 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_07_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_07_marcusaurelius_64kb.mp3" length="15660012" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>08. Chapter 8</title>
+      <description>Section 08 of Meditations by Marcus Aurelius, translated by George Long, read by Fr. Richard Zeile of Detroit for LibriVox. Public domain.</description>
+      <itunes:title>08. Chapter 8</itunes:title>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:35:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_08_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Sat, 01 Sep 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_08_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_08_marcusaurelius_64kb.mp3" length="17202315" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>09. Chapter 9</title>
+      <description>Section 09 of Meditations by Marcus Aurelius, translated by George Long, read by Fr. Richard Zeile of Detroit for LibriVox. Public domain.</description>
+      <itunes:title>09. Chapter 9</itunes:title>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:32:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_09_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Sun, 02 Sep 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_09_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_09_marcusaurelius_64kb.mp3" length="15667152" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>10. Chapter 10</title>
+      <description>Section 10 of Meditations by Marcus Aurelius, translated by George Long, read by ML Cohen for LibriVox. Public domain.</description>
+      <itunes:title>10. Chapter 10</itunes:title>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:28:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_10_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Mon, 03 Sep 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_10_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_10_marcusaurelius_64kb.mp3" length="13730086" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>11. Chapter 11</title>
+      <description>Section 11 of Meditations by Marcus Aurelius, translated by George Long, read by Leon Mire for LibriVox. Public domain.</description>
+      <itunes:title>11. Chapter 11</itunes:title>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:25:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_11_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Tue, 04 Sep 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_11_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_11_marcusaurelius_64kb.mp3" length="12345178" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>12. Chapter 12</title>
+      <description>Section 12 of Meditations by Marcus Aurelius, translated by George Long, read by Leon Mire for LibriVox. Public domain.</description>
+      <itunes:title>12. Chapter 12</itunes:title>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:22:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_12_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Wed, 05 Sep 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_12_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_12_marcusaurelius_64kb.mp3" length="10979496" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>13. M. Aurelius Antoninus</title>
+      <description>Section 13 of Meditations by Marcus Aurelius, translated by George Long, read by Leon Mire for LibriVox. Public domain.</description>
+      <itunes:title>13. M. Aurelius Antoninus</itunes:title>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:42:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_13_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Thu, 06 Sep 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_13_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_13_marcusaurelius_64kb.mp3" length="20602310" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>14. The Philosophy of Marcus Aurelius</title>
+      <description>Section 14 of Meditations by Marcus Aurelius, translated by George Long, read by ML Cohen for LibriVox. Public domain.</description>
+      <itunes:title>14. The Philosophy of Marcus Aurelius</itunes:title>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:58:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Marcus Aurelius, translated by George Long, read by LibriVox volunteers</itunes:author>
+      <guid isPermaLink="false">tag:archive.org,2007:meditations_0708_librivox:meditations_14_marcusaurelius_64kb.mp3</guid>
+      <pubDate>Fri, 07 Sep 2007 12:00:00 +0000</pubDate>
+      <link>https://www.archive.org/download/meditations_0708_librivox/meditations_14_marcusaurelius_64kb.mp3</link>
+      <enclosure url="https://www.archive.org/download/meditations_0708_librivox/meditations_14_marcusaurelius_64kb.mp3" length="27879821" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
